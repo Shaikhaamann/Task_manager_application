@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Task</string>
+    <string name="dashboard_title">Dashboard</string>
+    <string name="welcome_back">Welcome back!</string>
+    <string name="productivity_overview">Here your productivity overview</string>
+    <string name="pending">Pending</string>
+    <string name="completed">Completed</string>
+    <string name="upcoming">Upcoming</string>
+    <string name="recent_tasks"> Recent Tasks</string>
+    <string name="all_tasks">All Tasks</string>
+    <string name="settings_icon_description">Settings icon</string>
+    <string name="add_new_task">Add New Task</string>
+    <string name="title_label">Title</string>
+    <string name="hint_enter_task_title">Enter task title</string>
+    <string name="description_label">Description</string>
+    <string name="hint_enter_task_description">Enter task description</string>
+    <string name="due_date_label">Due Date</string>
+    <string name="hint_select_due_date">Select due date</string>
+    <string name="priority_label">Priority</string>
+    <string name="priority_low">Low</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_high">High</string>
+    <string name="submit_view_all_tasks">Submit View All Tasks</string>
+    <string name="completed_tasks_count">8</string>
+    <string name="pending_tasks_count">5</string>
+    <string name="upcoming_tasks_count">3</string>
+    <string name="completed_tasks_title">Completed Tasks</string>
+    <string name="completed_tasks_subtitle">Great work!</string>
+    <string name="completed_tasks_description">Here\'s a list of all tasks you\'ve completed.</string>
+    <string name="task_title_fix_login_bug">Fix Login Bug</string>
+    <string name="task_description_resolve_android_13">Resolve issue on Android 13 devices</string>
+    <string name="task_priority_low">Low</string>
+    <string name="submit_add_task">Submit Add Task</string>
+    <string name="app_logo_description">Task Manager App Logo</string>
+    <string name="app_name_welcome">Task Manager</string>
+    <string name="tagline">Kal Kareso Aaj Kar</string>
+    <string name="login">Login</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="upcoming_tasks_main_heading">Don\'t miss these upcoming tasks!</string>
+    <string name="upcoming_tasks_subheading">Upcoming Tasks</string>
+    <string name="task_title_team_meeting">Team Meeting</string>
+    <string name="task_description_team_meeting">Discuss project milestones with team.</string>
+    <string name="task_priority_medium">Medium</string>
+    <string name="task_title_client_demo">Client Demo</string>
+    <string name="task_description_client_demo">Prepare slides and demo app.</string>
+    <string name="task_priority_high">High</string>
+    <string name="task_title_update_portfolio">Update Portfolio</string>
+    <string name="task_description_update_portfolio">Add recent work and polish UI.</string>
+    <string name="task_priority_low_upcoming">Low</string>
+    <string name="all_tasks_list_description">List of all tasks</string>
+    <string name="all_tasks_title">All Tasks</string>
+
+    <string name="create_account">Create Account</string>
+    <string name="full_name">Full Name</string>
+    <string name="hint_full_name">John Doe</string>
+    <string name="email">Email</string>
+    <string name="hint_email">john@example.com</string>
+    <string name="password">Password</string>
+
+
+</resources>
